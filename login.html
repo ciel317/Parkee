@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Parkee</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body class="login-page">
+
+
+    <div class="login-box">
+
+        <h1 style="text-align:center;color: rgb(28, 8, 52);font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ">LOGIN</h1>
+        
+        <form onsubmit="loginSuccess(); return false;">
+
+            <label>Email</label>
+            <input type="email" required>
+            <br></br>
+            <label>Password</label>
+            <input type="password" required>
+            <br></br>
+            <input type="submit" value="Login">
+
+        </form>
+        <p style=text-align:center> <a href="#">Forgot password</a><br></br> Don't have an account?<a href="#">Register</a></p>
+
+
+    </div>
+    <script>
+    function loginSuccess() {
+    alert("✅ Login Successful!");
+    window.location.href = "index.html";
+    }
+    </script>
+</body>
+</html>

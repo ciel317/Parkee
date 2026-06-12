@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav>
+    <div class="logo-section">
+        <img src="images/logo text.png" alt="Logo" class="logo">
+        
+    </div>
+
+        <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" >About</a>
+        <a href="search.html">Search</a>
+        <a href="bookings.html"class="active">Bookings</a>
+        <a href="login.html">Login</a>
+        <a href="index.html#contact">Contact</a>
+        <button id="darkModeBtn" class="dark-btn">🌙</button>
+        </div>
+    </nav>
+
+    <h1>My Bookings</h1>
+
+<p class="booking-subtitle">
+    View your parking reservations and entry passes.
+</p>
+
+<table class="booking-table">
+
+    <tr>
+        <th>Booking ID</th>
+        <th>Location</th>
+        <th>Date</th>
+        <th>Vehicle No.</th>
+        <th>Status</th>
+        <th>QR Pass</th>
+    </tr>
+
+    <tr>
+        <td>BK101</td>
+        <td>Lulu Mall Parking</td>
+        <td>10-06-2026</td>
+        <td>KL07AB1234</td>
+        <td>Confirmed</td>
+        <td>
+            <button onclick="showQR()">📱 View QR</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td>BK102</td>
+        <td>Airport Parking</td>
+        <td>08-06-2026</td>
+        <td>KL07CD5678</td>
+        <td>Completed</td>
+        <td>
+            <button onclick="showQR()">📱 View QR</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td>BK103</td>
+        <td>Metro Parking</td>
+        <td>05-06-2026</td>
+        <td>KL07EF9012</td>
+        <td>Completed</td>
+        <td>
+            <button onclick="showQR()">📱 View QR</button>
+        </td>
+    </tr>
+
+</table>
+
+<div id="qrModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeQR()">&times;</span>
+
+        <h2>Parking Entry Pass</h2>
+
+        <img src="images/parking-qr.png" alt="QR Code">
+
+        <p>Scan this QR code at the parking entrance.</p>
+
+    </div>
+
+</div>
+<script>
+
+function showQR(){
+    document.getElementById("qrModal").style.display = "block";
+}
+
+function closeQR(){
+    document.getElementById("qrModal").style.display = "none";
+}
+
+</script>
+<script src="script.js"></script>
+</body>
+</html>

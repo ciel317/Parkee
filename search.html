@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Parking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav>
+    <div class="logo-section">
+        <img src="images/logo text.png" alt="Logo" class="logo">
+        
+    </div>
+
+        <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="search.html" class="active">Search</a>
+        <a href="bookings.html">Bookings</a>
+        <a href="login.html">Login</a>
+        <a href="index.html#contact">Contact</a>
+        <button id="darkModeBtn" class="dark-btn">🌙</button>
+        </div>
+    </nav>
+
+    <h1 style="color:  #3c0845;">Search Parking</h1>
+
+    <p class="search-subtitle">
+        Find available parking spaces by location or parking name.
+    </p>
+
+    <div class="search-container">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by location or parking name..."
+        onkeyup="searchParking()"
+    >
+
+</div>
+
+
+    <div class="parking-list">
+
+    <div class="parking-row">
+
+        <img src="images/lulu.png" alt="Lulu Mall Parking">
+
+        <div class="parking-details">
+            <h3>Lulu Mall Parking</h3>
+            <p>📍 Edappally, Kochi</p>
+            <p>🚗 Available Slots: 25</p>
+            <p>💰 ₹30 per hour</p>
+             <a href="booking.html">
+            <button>Book Now</button>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="parking-row">
+
+        <img src="images/airport.png" alt="Airport Parking">
+
+        <div class="parking-details">
+            <h3>Airport Parking</h3>
+            <p>📍 Nedumbassery, Kochi</p>
+            <p>🚗 Available Slots: 40</p>
+            <p>💰 ₹50 per hour</p>
+            <p>⚡ EV Charging Available</p>
+
+             <a href="booking.html">
+            <button>Book Now</button>
+            </a>
+        </div>
+
+        
+
+    </div>
+
+    
+
+    <div class="parking-row">
+
+        <img src="images/zudio.jpg" alt="Zudio Parking">
+         <div class="parking-details">
+
+            <h3>Zudio Parking</h3>
+
+            <p>📍 Kadavanthra Kochi</p>
+
+            <p>🚗 Available Slots: 40</p>
+
+            <p>⚡ EV Charging Available</p>
+
+            <p>💰 ₹20 per hour</p>
+
+            <a href="booking.html">
+            <button>Book Now</button>
+            </a>
+
+        </div>
+    </div>
+
+
+    <div class="parking-row">
+
+        <img src="images/hospital.jpg" alt="Hospital Parking">
+
+        <div class="parking-details">
+
+            <h3>Lourde hospital Parking</h3>
+
+            <p>📍 Pachalam Kochi</p>
+
+            <p>🚗 Available Slots: 40</p>
+
+            <p>⚡ EV Charging Available</p>
+
+            <p>💰 ₹20 per hour</p>
+
+            <a href="booking.html">
+            <button>Book Now</button>
+            </a>
+
+        </div>
+    </div>
+    <div class="parking-row">
+
+        <img src="images/school.jpg" alt="School Parking">
+
+        <div class="parking-details">
+
+            <h3>TocH public school Parking</h3>
+
+            <p>📍 Vyttila Kochi</p>
+
+            <p>🚗 Available Slots: 40</p>
+
+            <p>💰 ₹20 per hour</p>
+
+            <a href="booking.html">
+                <button>Book Now</button>
+            </a>
+
+        </div>
+    </div>
+
+     <div class="parking-row">
+
+        <img src="images/metro.jpeg" alt="metro Parking">
+
+        <div class="parking-details">
+
+            <h3>Metro Parking</h3>
+
+            <p>📍 Kadavanthra Kochi</p>
+
+            <p>🚗 Available Slots: 40</p>
+
+            <p>⚡ EV Charging Available</p>
+
+            <p>💰 ₹20 per hour</p>
+
+            <a href="booking.html">
+            <button>Book Now</button>
+            </a>
+
+        </div>
+    </div>
+
+</div>
+
+<script>
+
+function searchParking() {
+
+    let input =
+        document.getElementById("searchInput")
+        .value
+        .toLowerCase();
+
+    let cards =
+        document.querySelectorAll(".parking-row");
+
+    cards.forEach(function(card){
+
+        let text =
+            card.textContent.toLowerCase();
+
+        if(text.includes(input)){
+            card.style.display = "flex";
+        }
+        else{
+            card.style.display = "none";
+        }
+
+    });
+
+}
+
+</script>
+<script src="script.js"></script>
+</body>
+</html>

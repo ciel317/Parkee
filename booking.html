@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking page</title>
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body class="booking-page">
+    <br>
+    <h1>BOOK YOUR PARKING SLOT</h1>
+    <form class="booking-form" onsubmit="return bookingSuccess()">
+        <label>Name:</label><br>
+        <input type="text"  required>
+        <br></br>
+        <label>Phone no.:</label><br>
+        <input type="number" required>
+        <br></br>
+        <label> Vehicle type:</label><br>
+        <select>
+            <option>Select</option>
+            <option>Car</option>
+            <option>Bike</option>
+            <option>Scooter</option>
+            <option>EV car</option>
+            <option>EV scooter</option>
+            <option>Auto</option>
+        </select>
+        <br></br>
+        <label>Vehicle number:</label>
+        <input type="text" required>
+        <br></br>
+        <label>Date:</label>
+        <input type="date" required>
+        <br></br>
+        <label>Time:</label>
+        <input type="time" required>
+        <br></br>
+        <label>Duration:</label>
+        <input type="number" required>
+        <br></br>
+        <input type="submit" value="Confirm Booking">
+    </form>
+    <script>
+function bookingSuccess() {
+    alert("✅ Booking Done Successfully!");
+    window.location.href = "index.html";
+    return false;
+}
+</script>
+
+</body>
+</html>
